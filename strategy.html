@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แผนกลยุทธ์ - โรงเรียนไชยปราการ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- ส่วนกลาง --- */
+        body {
+            font-family: 'Sarabun', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* --- ส่วนหัว (Header) --- */
+        .top-bar {
+            background-color: #ffffff;
+            padding: 10px 0;
+            font-size: 14px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .top-bar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+
+        .banner {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+        }
+
+        .banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* --- เมนู (Navbar) --- */
+        .navbar {
+            background-color: #2c7ac5;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            list-style: none;
+            padding: 0;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-item a {
+            display: block;
+            padding: 15px 20px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-item a:hover {
+            background-color: #1a5a96;
+        }
+
+        .nav-item.dropdown>a::after {
+            content: " ▾";
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 250px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            z-index: 1;
+            border-top: 3px solid #ffcc00;
+        }
+
+        .dropdown-content a {
+            color: #444 !important;
+            padding: 12px 20px;
+            font-weight: normal;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .nav-item:hover .dropdown-content {
+            display: block;
+        }
+
+        /* --- ส่วนเนื้อหา (Strategy Content) --- */
+        .content {
+            max-width: 1200px;
+            margin: 30px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 4px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #2c7ac5;
+            border-left: 5px solid #2c7ac5;
+            padding-left: 15px;
+            margin-bottom: 30px;
+        }
+
+        h3 {
+            color: #1a5a96;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        .strategy-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .strategy-item {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            margin-bottom: 12px;
+            padding: 15px 20px;
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-start;
+            transition: transform 0.2s;
+        }
+
+        .strategy-item:hover {
+            transform: translateX(5px);
+            border-left: 5px solid #2c7ac5;
+        }
+
+        .number-box {
+            background: #2c7ac5;
+            color: white;
+            min-width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 15px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .text-box {
+            line-height: 1.6;
+        }
+
+        /* --- ส่วนท้าย (Footer) --- */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #333;
+            color: #eee;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div id="current-date"></div>
+            <div>ฝ่ายบริหารและวางแผนกลยุทธ์</div>
+        </div>
+    </div>
+
+    <div class="banner">
+        <img src="https://chaiprakarn.ac.th/wp-content/uploads/2025/08/cropped-S__9896022.jpg"
+            alt="Banner โรงเรียนไชยปราการ">
+    </div>
+
+    <nav class="navbar">
+        <ul class="nav-container">
+            <li class="nav-item">
+                <a href="index.html">หน้าแรก</a>
+            </li>
+
+            <li class="nav-item dropdown">
+                <a href="#">ข้อมูลโรงเรียน</a>
+                <div class="dropdown-content">
+                    <a href="history.html">ประวัติโรงเรียน</a>
+                    <a href="basic-info.html">ข้อมูลเบื้องต้น</a>
+                    <a href="vision.html">วิสัยทัศน์ พันธกิจ เป้าประสงค์</a>
+                    <a href="strategy.html">แผนกลยุทธ์</a>
+                    <a href="structure.html">ผังโครงสร้างบริหารงาน</a>
+                    <a href="directors.html">ทำเนียบผู้บริหาร</a>
+                </div>
+            </li>
+
+            <li class="nav-item dropdown">
+                <a href="#">ข้อมูลบุคลากร</a>
+                <div class="dropdown-content">
+                    <a href="admin-team.html">ผู้บริหาร</a>
+                    <a href="career.html">กลุ่มสาระการงานอาชีพ</a>
+                    <a href="arts.html">กลุ่มสาระศิลปะ</a>
+                    <a href="health.html">กลุ่มสาระสุขศึกษา และพลศึกษา</a>
+                    <a href="foreign.html">กลุ่มสาระภาษาต่างประเทศ</a>
+                    <a href="math.html">กลุ่มสาระคณิตศาสตร์</a>
+                    <a href="thai.html">กลุ่มสาระภาษาไทย</a>
+                    <a href="social.html">กลุ่มสาระสังคมศึกษา ศาสนา และวัฒนธรรม</a>
+                    <a href="science.html">กลุ่มสาระวิทยาศาสตร์และเทคโนโลยี</a>
+                </div>
+            </li>
+
+            <li class="nav-item">
+                <a href="contact.html">ติดต่อเรา</a>
+            </li>
+            <li class="nav-item"><a href="news.html">จดหมายข่าว</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h2>แผนกลยุทธ์และวัตถุประสงค์เชิงกลยุทธ์</h2>
+
+        <h3>แผนกลยุทธ์</h3>
+        <div class="strategy-list">
+            <div class="strategy-item">
+                <div class="number-box">1</div>
+                <div class="text-box">พัฒนาคุณภาพผู้เรียนให้เป็นไปตามมาตรฐานการศึกษาของสถานศึกษา</div>
+            </div>
+            <div class="strategy-item">
+                <div class="number-box">2</div>
+                <div class="text-box">ปลูกฝังผู้เรียนให้มีคุณธรรม จริยธรรม สำนึกในความเป็นไทย
+                    และวิถีชีวิตตามหลักปรัชญาของเศรษฐกิจพอเพียงเพื่อเป้าหมายการพัฒนาที่ยั่งยืน (SDGs)</div>
+            </div>
+            <div class="strategy-item">
+                <div class="number-box">3</div>
+                <div class="text-box">พัฒนาสมรรถนะของผู้บริหารสถานศึกษา
+                    ครูและบุคลากรทางการศึกษาให้เป็นไปตามมาตรฐานวิชาชีพ</div>
+            </div>
+            <div class="strategy-item">
+                <div class="number-box">4</div>
+                <div class="text-box">พัฒนาระบบการบริหารจัดการศึกษาให้มีประสิทธิภาพ ประสิทธิผล และมีความปลอดภัย
+                    รวมทั้งส่งเสริมการมีส่วนร่วมของภาคีเครือข่าย</div>
+            </div>
+            <div class="strategy-item">
+                <div class="number-box">5</div>
+                <div class="text-box">เพิ่มโอกาส ความเสมอภาค ลดความเหลื่อมล้ำทางการศึกษา
+                    เพื่อให้ผู้เรียนได้รับบริการทางการศึกษาอย่างทั่วถึงและเท่าเทียม</div>
+            </div>
+        </div>
+
+        <h3>วัตถุประสงค์เชิงกลยุทธ์</h3>
+        <div class="strategy-list">
+            <div class="strategy-item" style="border-left: 5px solid #ffcc00;">
+                <div class="number-box" style="background:#ffcc00; color: #333;">1</div>
+                <div class="text-box">เพื่อพัฒนาคุณภาพผู้เรียนให้เป็นไปตามมาตรฐานการศึกษาของสถานศึกษา</div>
+            </div>
+            <div class="strategy-item" style="border-left: 5px solid #ffcc00;">
+                <div class="number-box" style="background:#ffcc00; color: #333;">2</div>
+                <div class="text-box">เพื่อปลูกฝังผู้เรียนให้มีคุณธรรม จริยธรรม สำนึกในความเป็นไทย
+                    และวิถีชีวิตตามหลักปรัชญาของเศรษฐกิจพอเพียงเพื่อเป้าหมายการพัฒนาที่ยั่งยืน (SDGs)</div>
+            </div>
+            <div class="strategy-item" style="border-left: 5px solid #ffcc00;">
+                <div class="number-box" style="background:#ffcc00; color: #333;">3</div>
+                <div class="text-box">เพื่อพัฒนาสมรรถนะของผู้บริหารสถานศึกษา
+                    ครูและบุคลากรทางการศึกษาให้เป็นไปตามมาตรฐานวิชาชีพ</div>
+            </div>
+            <div class="strategy-item" style="border-left: 5px solid #ffcc00;">
+                <div class="number-box" style="background:#ffcc00; color: #333;">4</div>
+                <div class="text-box">เพื่อพัฒนาระบบบริหารจัดการศึกษาให้มีประสิทธิภาพประสิทธิผลและมีความปลอดภัย</div>
+            </div>
+            <div class="strategy-item" style="border-left: 5px solid #ffcc00;">
+                <div class="number-box" style="background:#ffcc00; color: #333;">5</div>
+                <div class="text-box">เพื่อส่งเสริมการมีส่วนร่วมของภาคีเครือข่ายในการบริหารจัดการการศึกษาของสถานศึกษา
+                </div>
+            </div>
+            <div class="strategy-item" style="border-left: 5px solid #ffcc00;">
+                <div class="number-box" style="background:#ffcc00; color: #333;">6</div>
+                <div class="text-box">เพื่อให้ผู้เรียนได้รับบริการทางการศึกษาอย่างทั่วถึงและเท่าเทียม</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; <span id="year"></span> โรงเรียนไชยปราการ สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาเชียงใหม่
+    </footer>
+
+    <script>
+        // อัปเดตปีและวันที่อัตโนมัติ
+        const d = new Date();
+        document.getElementById("year").innerHTML = d.getFullYear() + 543;
+        const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById("current-date").innerHTML = d.toLocaleDateString('th-TH', options);
+    </script>
+
+</body>
+
+</html>

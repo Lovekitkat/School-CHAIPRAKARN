@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ประวัติโรงเรียน - โรงเรียนไชยปราการ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- ส่วนกลาง: พื้นฐานหน้าเว็บ --- */
+        body {
+            font-family: 'Sarabun', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* --- ส่วนหัว (Header) --- */
+        .top-bar {
+            background-color: #ffffff;
+            padding: 10px 0;
+            font-size: 14px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .top-bar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+
+        .top-bar .latest-news {
+            color: #2c7ac5;
+            font-weight: bold;
+        }
+
+        .banner {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+        }
+
+        .banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* --- เมนู (Navbar) --- */
+        .navbar {
+            background-color: #2c7ac5;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            list-style: none;
+            padding: 0;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-item a {
+            display: block;
+            padding: 15px 20px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-item a:hover {
+            background-color: #1a5a96;
+        }
+
+        .nav-item.dropdown>a::after {
+            content: " ▾";
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 250px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            z-index: 1;
+            border-top: 3px solid #ffcc00;
+        }
+
+        .dropdown-content a {
+            color: #444 !important;
+            padding: 12px 20px;
+            font-weight: normal;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .nav-item:hover .dropdown-content {
+            display: block;
+        }
+
+        /* --- ส่วนเนื้อหาประวัติ (History Content) --- */
+        .content {
+            max-width: 1200px;
+            margin: 30px auto;
+            background: white;
+            padding: 40px;
+            min-height: 600px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+            border-radius: 4px;
+        }
+
+        h2 {
+            color: #2c7ac5;
+            border-left: 5px solid #2c7ac5;
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+
+        .history-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: flex-start;
+        }
+
+        .history-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .history-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .history-text {
+            flex: 2;
+            min-width: 300px;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        .year-highlight {
+            color: #2c7ac5;
+            font-weight: bold;
+            display: block;
+            margin-top: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        /* --- ส่วนท้าย (Footer) --- */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #333;
+            color: #eee;
+            margin-top: 50px;
+            font-size: 14px;
+        }
+
+        /* Responsive สำหรับมือถือ */
+        @media (max-width: 768px) {
+            .history-container {
+                flex-direction: column;
+            }
+
+            .nav-container {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div>วันอังคาร, พฤษภาคม 12, 2569</div>
+            <div><span class="latest-news">Latest:</span> ยินดีต้อนรับสู่เว็บไซต์โรงเรียน</div>
+        </div>
+    </div>
+
+    <div class="banner">
+        <img src="https://chaiprakarn.ac.th/wp-content/uploads/2025/08/cropped-S__9896022.jpg"
+            alt="Banner โรงเรียนไชยปราการ">
+    </div>
+
+    <nav class="navbar">
+        <ul class="nav-container">
+            <li class="nav-item">
+                <a href="index.html">หน้าแรก</a>
+            </li>
+
+            <li class="nav-item dropdown">
+                <a href="#">ข้อมูลโรงเรียน</a>
+                <div class="dropdown-content">
+                    <a href="history.html">ประวัติโรงเรียน</a>
+                    <a href="basic-info.html">ข้อมูลเบื้องต้น</a>
+                    <a href="vision.html">วิสัยทัศน์ พันธกิจ เป้าประสงค์</a>
+                    <a href="strategy.html">แผนกลยุทธ์</a>
+                    <a href="structure.html">ผังโครงสร้างบริหารงาน</a>
+                    <a href="directors.html">ทำเนียบผู้บริหาร</a>
+                </div>
+            </li>
+
+            <li class="nav-item dropdown">
+                <a href="#">ข้อมูลบุคลากร</a>
+                <div class="dropdown-content">
+                    <a href="admin-team.html">ผู้บริหาร</a>
+                    <a href="career.html">กลุ่มสาระการงานอาชีพ</a>
+                    <a href="arts.html">กลุ่มสาระศิลปะ</a>
+                    <a href="health.html">กลุ่มสาระสุขศึกษา และพลศึกษา</a>
+                    <a href="foreign.html">กลุ่มสาระภาษาต่างประเทศ</a>
+                    <a href="math.html">กลุ่มสาระคณิตศาสตร์</a>
+                    <a href="thai.html">กลุ่มสาระภาษาไทย</a>
+                    <a href="social.html">กลุ่มสาระสังคมศึกษา ศาสนา และวัฒนธรรม</a>
+                    <a href="science.html">กลุ่มสาระวิทยาศาสตร์และเทคโนโลยี</a>
+                </div>
+            </li>
+
+            <li class="nav-item">
+                <a href="contact.html">ติดต่อเรา</a>
+            </li>
+            <li class="nav-item"><a href="news.html">จดหมายข่าว</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h2>ประวัติโรงเรียนไชยปราการ</h2>
+
+        <div class="history-container">
+            <div class="history-image">
+                <img src="https://scontent.fnak1-1.fna.fbcdn.net/v/t39.30808-6/309042375_400028922293419_1513609804670230482_n.png?_nc_cat=109&ccb=1-7&_nc_sid=2a1932&_nc_ohc=cTbfJ2N-zHwQ7kNvwEo59q6&_nc_oc=AdrBH1PBePUzayvsjGTtb8jqCm-fk-a6O2WQ7ban3hUX3eNF-KRIPk-4UC7u2pmoVDY&_nc_zt=23&_nc_ht=scontent.fnak1-1.fna&_nc_gid=Q21r4ApIwxzzBzAqueG6cg&_nc_ss=7b2a8&oh=00_Af4Wrg-4RUTuHX9e1BcXnY6j-uAwaM82af7dlflVJBgJig&oe=6A09151C"
+                    alt="อาคารเรียนโรงเรียนไชยปราการ">
+            </div>
+
+            <div class="history-text">
+                <p>
+                    โรงเรียนไชยปราการตั้งอยู่ที่ 99 หมู่ที่ 2 ถนนสายเชียงใหม่ – ฝาง ตำบลหนองบัว อำเภอไชยปราการ
+                    จังหวัดเชียงใหม่ ตั้งขึ้นเมื่อปี พ.ศ. 2503 ณ บริเวณป่าช้าเก่า ซึ่งประชาชน ผู้ใหญ่บ้าน กำนัน
+                    นายอำเภอฝาง ศึกษาธิการอำเภอฝาง และคณะสงฆ์ ในตำบลปงตำ (เดิม)
+                    ได้ร่วมมือกันตัดโค่นต้นไม้ปรับสนามจนเรียบใช้การได้ พร้อมนั้น นายโท ลีฬหาชีวะ
+                    ได้มอบที่ดินของตนสมทบอีก 3 ไร่ 2 งาน รวมเป็นเนื้อที่ 13 ไร่ 1 งาน 28 ตารางวา
+                    ขณะก่อตั้งเริ่มแรกได้ไปอาศัยเรียนที่ศาลาวัดสุกาวาส (วัดแม่ขิ) เปิดสอนระดับ ม.1 – ม.3 (เทียบ ป.5 –
+                    ป.7) เดิมชื่อว่า “โรงเรียนมัธยมแม่ขิ“
+                </p>
+
+                <span class="year-highlight">ปี พ.ศ. 2505</span>
+                สร้างอาคารเรียนหนึ่งหลัง โดยเงินของนายน้อย – นางกิมเหรียญ สุวรรณ และนายโท ลีฬหาชีวะ
+                ปลูกสร้างอาคารเรียนชั้นเดียว แบบ ป.6ก จำนวน 7 ห้อง ชื่อว่า “อาคารกิมเหรียญอนุสรณ์”
+                และเปลี่ยนชื่อโรงเรียนเป็น “โรงเรียนแม่ขิประถมตอนปลาย“
+
+                <span class="year-highlight">ปี พ.ศ. 2508</span>
+                เปลี่ยนชื่อโรงเรียนเป็น <strong>“โรงเรียนไชยปราการ”</strong>
+                เนื่องจากชื่อเดิมไปพ้องกับชื่อโรงเรียนบ้านแม่ขิประถมต้น
+
+                <span class="year-highlight">ปี พ.ศ. 2517 - 2522</span>
+                ได้ริเริ่มหาทุนซื้อที่ดินสมทบเพิ่มเติมจากประชาชนและผู้ปกครองนักเรียน จนมีเนื้อที่รวมเป็นที่ดินทั้งสิ้น
+                30 ไร่ 3 งาน 67.52 ตารางวา
+
+                <span class="year-highlight">ปี พ.ศ. 2518</span>
+                เปิดสอนระดับมัธยมศึกษาตอนต้น (ม.ศ.1-ม.ศ.3) โอนสังกัดเข้าสังกัดกองการมัธยมศึกษา
+
+                <span class="year-highlight">ปี พ.ศ. 2532 - ปัจจุบัน</span>
+                เปิดสอนหลักสูตรมัธยมศึกษาตอนปลาย (มัธยมศึกษาปีที่ 4-6) มาจนถึงปัจจุบัน
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 โรงเรียนไชยปราการ สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาเชียงใหม่
+    </footer>
+
+</body>
+
+</html>

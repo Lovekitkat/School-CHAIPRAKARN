@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรก | โรงเรียนไชยปราการ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* 1. Top Bar (แถบวันที่และข่าวล่าสุดด้านบนสุด) */
+        .top-bar {
+            background-color: #ffffff;
+            padding: 10px 0;
+            font-size: 14px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .top-bar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+
+        .top-bar .latest-news {
+            color: #2c7ac5;
+            font-weight: bold;
+        }
+
+        /* 2. ส่วนรูป Banner */
+        .banner {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+        }
+
+        .banner img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* 3. แถบเมนู (Navbar) */
+        .navbar {
+            background-color: #2c7ac5;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            list-style: none;
+            padding: 0;
+        }
+
+        .nav-item {
+            position: relative;
+        }
+
+        .nav-item a {
+            display: block;
+            padding: 15px 20px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-item a:hover {
+            background-color: #1a5a96;
+        }
+
+        /* ลูกศรชี้ลง */
+        .nav-item.dropdown>a::after {
+            content: " ▾";
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        /* เมนูย่อย (Dropdown) */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 280px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            z-index: 1;
+            border-top: 3px solid #ffcc00; /* เส้นสีทองด้านบน */
+        }
+
+        .dropdown-content a {
+            color: #444 !important;
+            padding: 12px 20px;
+            font-weight: normal;
+            border-bottom: 1px solid #f0f0f0;
+            text-align: left;
+            line-height: 1.4;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f8f9fa;
+            color: #2c7ac5 !important;
+            padding-left: 25px; /* เพิ่มลูกเล่นขยับนิดหน่อยเวลาชี้ */
+        }
+
+        .nav-item:hover .dropdown-content {
+            display: block;
+        }
+
+        .dropdown-content a:last-child {
+            border-bottom: none;
+        }
+
+        /* 4. ส่วนเนื้อหา (Content) */
+        .content {
+            max-width: 1200px;
+            margin: 30px auto;
+            background: white;
+            padding: 40px;
+            min-height: 600px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+            border-radius: 4px;
+        }
+
+        h2 {
+            color: #2c7ac5;
+            border-left: 5px solid #2c7ac5;
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+
+        /* ส่วนท้าย (Footer) */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #333;
+            color: #eee;
+            margin-top: 50px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div>วันอังคาร, พฤษภาคม 12, 2569</div>
+            <div><span class="latest-news">Latest:</span> ประกาศรายชื่อนักเรียน ปีการศึกษา 2569 รอบทั่วไป</div>
+        </div>
+    </div>
+
+    <div class="banner">
+        <img src="https://chaiprakarn.ac.th/wp-content/uploads/2025/08/cropped-S__9896022.jpg" alt="Banner โรงเรียนไชยปราการ">
+    </div>
+
+    <nav class="navbar">
+        <ul class="nav-container">
+            <li class="nav-item">
+                <a href="mian page.html">หน้าแรก</a>
+            </li>
+
+            <li class="nav-item dropdown">
+                <a href="#">ข้อมูลโรงเรียน</a>
+                <div class="dropdown-content">
+                    <a href="history.html">ประวัติโรงเรียน</a>
+                    <a href="basic-info.html">ข้อมูลเบื้องต้น</a>
+                    <a href="vision.html">วิสัยทัศน์ พันธกิจ เป้าประสงค์</a>
+                    <a href="strategy.html">แผนกลยุทธ์</a>
+                    <a href="structure.html">ผังโครงสร้างบริหารงาน</a>
+                    <a href="directors.html">ทำเนียบผู้บริหาร</a>
+                </div>
+            </li>
+
+            <li class="nav-item dropdown">
+                <a href="#">ข้อมูลบุคลากร</a>
+                <div class="dropdown-content">
+                    <a href="admin-team.html">ผู้บริหาร</a>
+                    <a href="career.html">กลุ่มสาระการงานอาชีพ</a>
+                    <a href="arts.html">กลุ่มสาระศิลปะ</a>
+                    <a href="health.html">กลุ่มสาระสุขศึกษา และพลศึกษา</a>
+                    <a href="foreign.html">กลุ่มสาระภาษาต่างประเทศ</a>
+                    <a href="math.html">กลุ่มสาระคณิตศาสตร์</a>
+                    <a href="thai.html">กลุ่มสาระภาษาไทย</a>
+                    <a href="social.html">กลุ่มสาระสังคมศึกษา ศาสนา และวัฒนธรรม</a>
+                    <a href="science.html">กลุ่มสาระวิทยาศาสตร์และเทคโนโลยี</a>
+                </div>
+            </li>
+
+            <li class="nav-item">
+                <a href="news.html">จดหมายข่าว</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="contact.html">ติดต่อเรา</a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h2>ยินดีต้อนรับสู่เว็บไซต์โรงเรียนไชยปราการ</h2>
+        <p>ยินดีต้อนรับเข้าสู่ระบบสารสนเทศเพื่อการศึกษา...</p>
+        
+        </div>
+
+    <footer>
+        &copy; 2026 โรงเรียนไชยปราการ สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาเชียงใหม่
+    </footer>
+
+</body>
+
+</html>
